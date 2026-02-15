@@ -1,0 +1,30 @@
+# Fine-Tuning Job Configuration
+# ================================
+# Copy this file and modify for your specific fine-tuning run.
+
+# Base model to fine-tune
+model: "gpt-4o-mini-2024-07-18"
+
+# Training data
+training_file: "data/training_data.jsonl"
+validation_file: null  # Optional: path to validation JSONL file
+
+# Custom suffix appended to the fine-tuned model name (max 64 chars)
+suffix: null
+
+# Seed for reproducibility (optional)
+seed: null
+
+# Hyperparameters (set to "auto" for OpenAI defaults)
+hyperparameters:
+  n_epochs: "auto"
+  batch_size: "auto"
+  learning_rate_multiplier: "auto"
+
+# Job monitoring
+monitoring:
+  poll_interval_seconds: 30
+  show_events: true
+
+# Metadata for tracking (up to 16 key-value pairs)
+metadata: {}
